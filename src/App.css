@@ -1,0 +1,16 @@
+
+.carousel-item img {
+  height: 600px;       
+  object-fit: cover;    
+  object-position: center; 
+}
+
+p{
+  color: gray;
+  font-weight: 600;
+}
+.container img {
+width: 200px;
+height: 200px;
+border-radius: 10%;
+}
